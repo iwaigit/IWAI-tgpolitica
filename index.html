@@ -4,67 +4,70 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Política de Privacidad | @iwai_telebot | IWAI</title>
-    <style>
-        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; line-height: 1.7; max-width: 900px; margin: 40px auto; padding: 30px; border: 1px solid #e0e0e0; border-radius: 6px; color: #333; }
-        header { border-bottom: 3px solid #007bff; padding-bottom: 10px; margin-bottom: 30px; }
-        h1 { color: #007bff; font-size: 28px; margin: 0; }
-        h1 small { color: #6c757d; font-size: 16px; font-weight: normal; display: block; margin-top: 5px; }
-        h2 { color: #343a40; font-size: 22px; border-bottom: 1px dashed #e9ecef; padding-bottom: 5px; margin-top: 35px; }
-        ul { list-style-type: square; padding-left: 20px; }
-        strong { color: #000; }
-        .key-phrase { font-style: italic; color: #007bff; font-weight: bold; }
-        .contact-info { background-color: #f8f9fa; padding: 15px; border: 1px solid #dee2e6; border-radius: 4px; margin-top: 20px; }
-        footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid #ccc; font-size: 0.85em; text-align: center; color: #6c757d; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <h1>Declaración de Privacidad Corporativa</h1>
-        <small>@iwai_telebot - IWAI: Automatización con alma.</small>
-    </header>
+    <div class="linkedin-container">
+        <header>
+            <h1 class="main-title">Declaración de Privacidad Corporativa</h1>
+            <p class="subtitle">@iwai_telebot - <span class="key-phrase">IWAI: Automatización con alma.</span></p>
+        </header>
 
-    <p>Esta política formaliza la **lógica estructurada** que rige el manejo de datos por parte de nuestro Agente de Automatización, **@iwai_telebot**.</p>
-    <p>El bot opera bajo el mandato de **mínima recopilación** de información, garantizando que todo dato procesado se utilice **estrictamente** para la **ejecución eficiente** de los flujos de trabajo de automatización.</p>
+        <section class="intro-section">
+            <p>Esta política formaliza la **lógica estructurada** que rige el manejo de datos por parte de nuestro Agente de Automatización, **@iwai_telebot**.</p>
+            <p>El bot opera bajo el mandato de **mínima recopilación** de información, garantizando que todo dato procesado se utilice **estrictamente** para la **ejecución eficiente** de los flujos de trabajo de automatización.</p>
+        </section>
 
-    <h2>1. Responsable de la Arquitectura de Datos</h2>
-    <p>El responsable del diseño e implementación de la lógica de procesamiento de datos es **IWAI - Automated Processes**, con supervisión directa del CEO, Pablo Weber.</p>
-    <div class="contact-info">
-        Para solicitudes técnicas o de cumplimiento, dirija su comunicación a:<br>
-        Email: **[AQUÍ SU CORREO ELECTRÓNICO DE CUMPLIMIENTO]**
+        <section>
+            <h2>1. Responsable de la Arquitectura de Datos</h2>
+            <p>El responsable del diseño e implementación de la lógica de procesamiento de datos es **IWAI - Automated Processes**, con supervisión directa del CEO, Pablo Weber.</p>
+            <div class="contact-info">
+                Para solicitudes técnicas o de cumplimiento, dirija su comunicación a:<br>
+                Email: **iconwebai@gmail.com**
+            </div>
+        </section>
+
+        <section>
+            <h2>2. Flujo de Datos y Elementos Recopilados</h2>
+            <p>La recopilación se limita a identificadores técnicos y contenido necesario para el procesamiento lógico:</p>
+            <ul>
+                <li>**Identificadores de Conexión (Necesario):** El <code>User ID</code> y el <code>Chat ID</code> de Telegram. Son cruciales para el **enrutamiento preciso** de las respuestas y la persistencia de la sesión.</li>
+                <li>**Metadata de Interacción (Necesario):** El timestamp de la interacción y el <code>Tipo de Mensaje</code>. Se usan para mantener la **integridad lógica** de los flujos.</li>
+                <li>**Contenido de Entrada (Necesario):** El texto de los mensajes enviados al bot. Este contenido es la **entrada del flujo de automatización** y se procesa según la solicitud del usuario (n8n, JSON, etc.).</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>3. Fundamento Lógico y Finalidad</h2>
+            <p>El tratamiento de datos se basa en la **necesidad operativa y contractual** (ejecución de servicios). Las finalidades son:</p>
+            <ul>
+                <li>**Ejecución de Flujos:** Procesar las entradas del usuario para activar las secuencias de automatización empresarial.</li>
+                <li>**Seguridad y Logística:** Mantener registros de acceso y actividad para el diagnóstico de fallas, auditoría de seguridad y optimización de la **infraestructura** subyacente.</li>
+                <li>**Mejora Continua:** Analizar patrones de interacción agregados para refinar la **lógica de los prompts** y la eficiencia del servicio.</li>
+            </ul>
+            <p>En línea con nuestra ética corporativa, los datos **no serán transferidos, vendidos o utilizados** para actividades de perfilado comercial o marketing.</p>
+        </section>
+
+        <section>
+            <h2>4. Seguridad Digital y Retención</h2>
+            <p>La **seguridad digital** es una prioridad. Implementamos medidas técnicas avanzadas para proteger los datos, incluyendo:</p>
+            <ul>
+                <li>Cifrado de datos **en tránsito** (TLS/SSL) y **en reposo** en los servidores de almacenamiento.</li>
+                <li>Control de acceso estricto, limitando la visibilidad de los datos solo al personal técnico autorizado.</li>
+            </ul>
+            <p>Los datos se retendrán durante el tiempo estrictamente necesario para cumplir con los fines descritos y las obligaciones legales.</p>
+        </section>
+
+        <section>
+            <h2>5. Derechos del Titular de los Datos</h2>
+            <p>Los usuarios mantienen los derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO) sobre sus datos. Para ejercerlos, por favor, utilice el correo de contacto empresarial especificado en la Sección 1.</p>
+        </section>
+
+        <footer>
+            <p><strong>Pablo: Donde el flujo es arte y la lógica es ley.</strong></p>
+            <p>Documento Versión 1.0 - **04 de Noviembre de 2025**</p>
+        </footer>
     </div>
-
-    <h2>2. Flujo de Datos y Elementos Recopilados</h2>
-    <p>La recopilación se limita a identificadores técnicos y contenido necesario para el procesamiento lógico:</p>
-    <ul>
-        <li>**Identificadores de Conexión (Necesario):** El `User ID` y el `Chat ID` de Telegram. Estos son cruciales para el **enrutamiento preciso** de las respuestas y la persistencia de la sesión.</li>
-        <li>**Metadata de Interacción (Necesario):** El timestamp de la interacción y el `Tipo de Mensaje`. Se usan para mantener la **integridad lógica** de los flujos.</li>
-        <li>**Contenido de Entrada (Necesario):** El texto de los mensajes enviados al bot. Este contenido es la **entrada del flujo de automatización** y se procesa según la solicitud del usuario (n8n, JSON, etc.).</li>
-    </ul>
-
-    <h2>3. Fundamento Lógico y Finalidad</h2>
-    <p>El tratamiento de datos se basa en la **necesidad operativa y contractual** (ejecución de servicios). Las finalidades son:</p>
-    <ul>
-        <li>**Ejecución de Flujos:** Procesar las entradas del usuario para activar las secuencias de automatización empresarial.</li>
-        <li>**Seguridad y Logística:** Mantener registros de acceso y actividad para el diagnóstico de fallas, auditoría de seguridad y optimización de la **infraestructura** subyacente.</li>
-        <li>**Mejora Continua:** Analizar patrones de interacción agregados para refinar la **lógica de los prompts** y la eficiencia del servicio.</li>
-    </ul>
-    <p>En línea con nuestra ética corporativa, los datos **no serán transferidos, vendidos o utilizados** para actividades de perfilado comercial o marketing.</p>
-
-    <h2>4. Seguridad Digital y Retención</h2>
-    <p>La **seguridad digital** es una prioridad. Implementamos medidas técnicas avanzadas para proteger los datos, incluyendo:</p>
-    <ul>
-        <li>Cifrado de datos **en tránsito** (TLS/SSL) y **en reposo** en los servidores de almacenamiento.</li>
-        <li>Control de acceso estricto, limitando la visibilidad de los datos solo al personal técnico autorizado.</li>
-    </ul>
-    <p>Los datos se retendrán durante el tiempo estrictamente necesario para cumplir con los fines descritos y las obligaciones legales.</p>
-
-    <h2>5. Derechos del Titular de los Datos</h2>
-    <p>Los usuarios mantienen los derechos de Acceso, Rectificación, Cancelación y Oposición (ARCO) sobre sus datos. Para ejercerlos, por favor, utilice el correo de contacto empresarial especificado en la Sección 1.</p>
-
-    <footer>
-        <p><strong>Pablo: Donde el flujo es arte y la lógica es ley.</strong></p>
-        <p>Documento Versión 1.0 - [**FECHA DE HOY**]</p>
-    </footer>
 </body>
 </html>
